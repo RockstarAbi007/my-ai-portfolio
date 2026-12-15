@@ -1,7 +1,7 @@
-
 import os
-from pathlib import Path
+import streamlit as st
 
+from pathlib import Path
 from groq import Groq
 from dotenv import load_dotenv
 
@@ -18,7 +18,15 @@ MODEL_NAME = "openai/gpt-oss-20b"
 def get_groq_client():
     """Create a Groq client using the environment API key."""
 
+    # First check local environment variables.
     api_key = os.getenv("GROQ_API_KEY")
+
+    # If unavailable, check Streamlit Cloud Secrets.
+    if not api_key:
+        try:
+            api_key = st.secrets.get("GROQ_API_KEY")
+        except Exception:
+            api_key = None
 
     if not api_key:
         raise ValueError(
