@@ -1,6 +1,6 @@
 # My AI Portfolio
 
-**Name:**  Abilash S
+**Name:**   Abilash S
 **Course:** Generative AI Module  
 **Department:** B.E. Mechatronics  
 **College:** Sathyabama Institute of Science and Technology  
