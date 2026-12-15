@@ -1,38 +1,46 @@
-# Prompt 01: prompt_structure
+# Prompt 1: Supplier Performance Analysis
 
-**Task:** what I wanted the AI to do
+## Objective
+Analyse supplier performance using procurement data.
 
-## Weak prompt (before)
-```
-Explain photosynthesis
-```
+### 1. Original Weak Prompt
 
-## Improved prompt (after)
-```
-ROLE: You are a Biology  teacher. 
-TASK: Explain Photosynthesis . 
-CONTEXT: The student is struggling in biology. 
-INSTRUCTIONS : Explain in 5 bullet points , under 100 words , With one real - life example .  
-AUDIENCE: Class 8 Student
-```
+Analyse this supplier and tell me how good it is.
 
-## Scores (1 to 5)
-| Tool | Version | Relevance | Format | Tone | Accuracy |
-|------|---------|-----------|--------|------|----------|
-| ChatGPT | before | 5 | 4 | 3 | 5 |
-| ChatGPT | after | 5 | 5 | 4  | 5  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+### 2. Improved Prompt
 
-## Failure observed
+Act as a professional procurement performance analyst.
 
-## Change made
+Analyse the following supplier metrics:
 
-## Result after change
-Improved / No change / Worse
+- Supplier name: [Supplier Name]
+- Total purchase orders: [Number]
+- On-time delivery rate: [Percentage]
+- Rejection rate: [Percentage]
+- Average unit price: [Amount]
+- Overall supplier score: [Score]
 
-## Honest conclusion
+Prepare a structured performance analysis containing:
+
+1. Overall performance assessment.
+2. Supplier strengths.
+3. Areas requiring improvement.
+4. Practical recommendations.
+
+Use only the supplied figures. Do not invent industry benchmarks, historical results, targets or contractual requirements.
+
+Clearly distinguish observations from recommendations.
+
+### 3. Measured Result
+
+**Evaluation method:** Compare the response generated using the original prompt with the response generated using the improved prompt.
+
+**Original prompt result:** To be recorded after testing.
+
+**Improved prompt result:** To be recorded after testing.
+
+**Observed improvement:** To be recorded after comparing both outputs.
+
+### 4. Learning
+
+Adding structured inputs, specific output requirements and factual restrictions makes AI-generated supplier analysis more useful and easier to verify.
