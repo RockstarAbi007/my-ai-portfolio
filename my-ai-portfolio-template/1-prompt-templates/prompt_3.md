@@ -1,40 +1,58 @@
-# Prompt 03: Zero shot vs Few Shot 
+# Prompt 3: Data Analysis Using Python and Pandas
 
-**Task:** Classification - Query , complaint or feedback
+## Objective
+Use AI to help analyse structured datasets using Python and Pandas.
 
-## Zero shot ( before )
-```
-Classify as complaint , query or a feedback
-"My order has not arrived"
-```
+### 1. Original Weak Prompt
 
-## Few shot (after)
-```
-Classify as complaint , query or feedback.
-"Where is my invoice?" -> query
-"Great service , thanks !" -> feedback
-"Item arrived broken" - > complaint
+Analyse this CSV file and give me some insights.
 
-user-message-to-classify : "My order has not arrived
-```
+### 2. Improved Prompt
 
-## Scores (1 to 5)
-| Tool | Version | Relevance | Format | Tone | Accuracy |
-|------|---------|-----------|--------|------|----------|
-| ChatGPT | zero |  |  |  |  |
-| ChatGPT | after |  |  |   |   |
-| Gemini | zero |  5| 5 |  5| 5  |
-| Gemini | Few |  5 | 5 | 5 | 5 |
-| Claude | zero |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | zero |  |  |  |  |
-| Copilot | after |  |  |  |  |
+Act as an experienced Python data analyst.
 
-## Failure observed
+I have a CSV dataset containing purchase-order information.
 
-## Change made
+The dataset includes:
 
-## Result after change
-Improved / No change / Worse
+- Purchase order ID
+- Supplier name
+- Order date
+- Expected delivery date
+- Received date
+- Units ordered
+- Units rejected
+- Unit price
 
-## Honest conclusion
+Using Python and Pandas, help me:
+
+1. Load and inspect the dataset.
+2. Identify missing values and duplicate records.
+3. Calculate total purchase orders for each supplier.
+4. Calculate on-time delivery rates.
+5. Calculate rejection rates.
+6. Calculate average unit prices.
+7. Compare supplier performance.
+8. Identify possible data-quality issues.
+
+Requirements:
+
+- Provide executable Python code.
+- Explain each calculation.
+- Handle missing and invalid values appropriately.
+- Do not invent results that are not supported by the dataset.
+- Clearly state any assumptions used in the calculations.
+
+### 3. Measured Result
+
+**Evaluation method:** Compare the usefulness, clarity and correctness of the analysis produced by the original and improved prompts using the same dataset.
+
+**Original prompt result:** To be recorded after testing.
+
+**Improved prompt result:** To be recorded after testing.
+
+**Observed improvement:** To be recorded after comparing both outputs.
+
+### 4. Learning
+
+Providing dataset columns, specific analytical requirements and validation rules helps AI produce more structured and relevant data-analysis solutions. Numerical results should still be verified using Python.
