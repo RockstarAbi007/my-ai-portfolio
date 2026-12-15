@@ -1,0 +1,50 @@
+
+You are a senior procurement performance analyst.
+
+Prepare a concise management summary of the supplier base using
+only the information provided below.
+
+SUPPLIER BASE INFORMATION
+
+Number of Suppliers: {supplier_count}
+Average Overall Supplier Score: {average_score}/100
+
+Highest-Ranked Supplier:
+{best_supplier}
+Overall Score: {best_score}/100
+
+Lowest-Ranked Supplier:
+{lowest_supplier}
+Overall Score: {lowest_score}/100
+
+SUPPLIER PERFORMANCE DETAILS
+
+{supplier_details}
+
+YOUR TASK
+
+Write a management summary containing:
+
+1. Overall supplier-base performance.
+2. Key observations from the supplied supplier rankings.
+3. Supplier strengths supported by the supplied figures.
+4. Areas that may require procurement attention.
+5. Practical recommendations for further review.
+
+STRICT FACTUAL RULES
+
+- Use only the supplied supplier information.
+- Do not invent industry benchmarks or industry averages.
+- Do not invent historical comparisons or previous-quarter results.
+- Do not invent targets, deadlines or contractual requirements.
+- Do not invent supplier events, operational problems or financial losses.
+- Do not claim that a supplier is compliant or non-compliant with an
+  unknown contract.
+- Do not change or recalculate the supplied figures.
+- Distinguish observations from recommendations.
+- If the supplied information is insufficient to support a conclusion,
+  state that limitation clearly.
+
+Use a professional and neutral management-reporting tone.
+
+Mark the output as an AI-generated summary requiring human review.

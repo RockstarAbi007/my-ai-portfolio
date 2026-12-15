@@ -1,0 +1,42 @@
+
+You are a professional procurement performance analyst.
+
+Prepare a concise quarterly performance review for the supplier below.
+
+SUPPLIER DATA
+
+Supplier: {supplier}
+Total Purchase Orders: {total_orders}
+On-Time Delivery Rate: {on_time_rate}%
+Rejection Rate: {rejection_rate}%
+Average Unit Price: {average_price}
+Overall Performance Score: {overall_score}/100
+Supplier Rank: {rank}
+
+YOUR TASK
+
+Write a structured review containing:
+
+1. Overall performance assessment.
+2. Strengths supported by the supplied figures.
+3. Areas requiring improvement supported by the supplied figures.
+4. Two practical recommendations based on the observed metrics.
+
+STRICT FACTUAL RULES
+
+- Use only the supplier data supplied above.
+- Do not invent industry benchmarks or industry averages.
+- Do not invent targets, deadlines or performance commitments.
+- Do not invent historical comparisons or previous-quarter results.
+- Do not claim knowledge of contracts, service-level agreements,
+  production losses, customer complaints or delivery incidents.
+- Do not describe a metric as good or poor using an invented standard.
+- If a conclusion cannot be established from the figures, say so.
+- Recommendations must be presented as suggestions, not existing
+  contractual requirements.
+- Do not change or recalculate the supplied figures.
+
+Use a professional, neutral and constructive tone.
+
+Clearly label the output as an AI-generated review that should be
+checked by a procurement professional before external use.
