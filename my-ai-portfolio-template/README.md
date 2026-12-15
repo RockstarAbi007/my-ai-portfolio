@@ -1,6 +1,6 @@
 # My AI Portfolio
 
-**Name:** Hari Haran D  
+**Name:**  Abilash S
 **Course:** Generative AI Module  
 **Department:** B.E. Mechatronics  
 **College:** Sathyabama Institute of Science and Technology  
